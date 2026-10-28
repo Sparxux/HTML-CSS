@@ -3,6 +3,10 @@
         color: rgb(0, 113, 133);
     }
 
+    .hyperlink:hover {
+        color: rgb(189, 128, 14);
+    }
+
     .shoes-font {
         color: black;
         font-weight: bold;
@@ -16,23 +20,42 @@
 
     .cart-button {
         font-weight: bold;
-        background-color: rgb(255, 216, 20);
+        background-color: rgba(255, 216, 20, 0.9);
         border: none;
         height: 36px;
         width: 120px;
         border-radius: 18px;
         margin-right: 8px;
         cursor: pointer;
+        transition: background-color 0.15s, opacity 0.15s;
+    }
+
+    .cart-button:hover {
+        background-color: rgba(255, 216, 20, 1);
+    }
+
+    .cart-button:active {
+        opacity: 0.8;
     }
 
     .buy-button {
         font-weight: bold;
-        background-color: rgb(255, 164, 28);
+        background-color: rgb(255, 175, 55);
         border: none;
         height: 36px;
         width: 120px;
         border-radius: 18px;
         cursor: pointer;
+        transition: background-color 0.15s, opacity 0.15s;
+        ;
+    }
+
+    .buy-button:hover {
+        background-color: rgb(255, 164, 28);
+    }
+
+    .buy-button:active {
+        opacity: 0.8;
     }
 </style>
 
