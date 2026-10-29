@@ -1,0 +1,99 @@
+--! Css Box-Model Exercises
+
+<style>
+    .back-button {
+        margin-right: 10px;
+        cursor: pointer;
+    }
+
+    .page {
+        margin-right: 5px;
+        cursor: pointer;
+    }
+
+    .next-button {
+        margin-left: 5px;
+        cursor: pointer;
+    }
+
+    .stretch-button {
+        color: white;
+        background-color: green;
+        border: none;
+        cursor: pointer;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        padding-left: 12px;
+        padding-right: 12px;
+        transition: padding-left 0.8s,
+            padding-right 0.8s, padding-bottom 0.8s,
+            padding-top 0.8s;
+    }
+
+    .stretch-button:hover {
+        padding-top: 16px;
+        padding-bottom: 16px;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .shadow-button {
+        color: white;
+        background-color: green;
+        border: none;
+        cursor: pointer;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 12px;
+        padding-right: 12px;
+        box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.4);
+        /* transition: margin-left 0.15s, margin-right 0.15s,
+            box-shadow 0.15s; */
+    }
+
+    .shadow-button:active {
+        margin-left: 2px;
+        margin-top: 2px;
+        box-shadow: none;
+    }
+
+    .line-button {
+        color: white;
+        background-color: green;
+        border: none;
+        cursor: pointer;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        padding-left: 12px;
+        padding-right: 12px;
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .line-button:hover {
+        padding-left: 18px;
+        padding-right: 18px;
+        margin-left: 2px;
+        margin-right: 2px;
+    }
+</style>
+
+<button class="back-button">Back</button>
+<a href="" class="page">1</a>
+<a href="" class="page">2</a>
+<a href="" class="page">3</a>
+<a href="" class="page">4</a>
+<a href="" class="page">5</a>
+<button class="next-button">Next</button>
+
+<p> </p>
+
+<button class="stretch-button">Stretch</button>
+<p></p>
+
+<button class="shadow-button">Shadow</button>
+<p></p>
+
+<button class="line-button">One</button>
+<button class="line-button">Two</button>
+<button class="line-button">Three</button>
